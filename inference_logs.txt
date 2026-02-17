@@ -1,0 +1,3 @@
+[2026-02-17 14:41:04] Video: Datasets_split/test/JumpRope/v_JumpRope_g05_c02.avi | Inference Time: 0.5582s | Predicted Label: JumpRope
+[2026-02-17 14:42:18] Video: Datasets_split/test/PullUps/v_PullUps_g10_c01.avi | Inference Time: 0.5094s | Predicted Label: PullUps
+[2026-02-17 14:43:05] Video: Datasets_split/test/JumpingJack/v_JumpingJack_g24_c02.avi | Inference Time: 0.5307s | Predicted Label: JumpingJack
