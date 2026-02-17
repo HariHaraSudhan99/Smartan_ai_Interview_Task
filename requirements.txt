@@ -1,0 +1,10 @@
+torch
+torchvision
+torchaudio
+scikit-learn
+matplotlib
+Seaborn
+pytorchvideo
+decord
+transformers
+numpy
